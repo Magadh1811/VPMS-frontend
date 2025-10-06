@@ -1,4 +1,4 @@
-# VPMS Frontend
+# Vehicles Parking Management System — Frontend (React + Tailwind + Vite + Typescript)
 
 A modern, responsive web application built with React, Vite, and TypeScript for the Vehicle Parking Management System.
 
